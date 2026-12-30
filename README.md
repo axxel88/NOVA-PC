@@ -1,3 +1,3 @@
 # NOVA PC
 
-Projet d'assistant intelligent de maintenance Windows.
+Sprint 0001 - Fondations du projet.
