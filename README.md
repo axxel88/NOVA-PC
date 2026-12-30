@@ -1,2 +1,5 @@
-# NOVA PC Sprint 0002
-Interface de base.
+# NOVA PC
+
+Intelligent Windows Assistant.
+
+Sprint 0003 - Fondation du projet.
