@@ -1,5 +1,3 @@
-# NOVA PC
+# Sprint 0004 - Interface NOVA PC
 
-Intelligent Windows Assistant.
-
-Sprint 0003 - Fondation du projet.
+Premiere interface graphique PySide6.
