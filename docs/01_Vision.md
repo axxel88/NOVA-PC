@@ -1,2 +1,3 @@
 # Vision
-Créer un assistant intelligent Windows gratuit, sûr et modulaire.
+
+Objectif : créer un assistant intelligent Windows.
