@@ -1,3 +1,2 @@
-# NOVA PC
-
-Projet d'assistant intelligent de maintenance Windows.
+# NOVA PC Sprint 0002
+Interface de base.
