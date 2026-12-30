@@ -1,2 +1,3 @@
-# NOVA-PC
-Un logiciel qui comprend Windows
+# NOVA PC
+
+Projet d'assistant intelligent de maintenance Windows.
