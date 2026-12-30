@@ -1,3 +1,0 @@
-# Plugins
-
-Système extensible communautaire.
